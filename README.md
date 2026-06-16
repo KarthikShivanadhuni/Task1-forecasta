@@ -1,6 +1,6 @@
 # 📊 Forecasta — Sales & Demand Forecasting Platform
 
-![Dashboard Preview](project-docs/screenshots/empty_dashboard_1781544792833.png)
+
 
 **Forecasta** is a production-ready, full-stack machine learning application designed to help businesses turn historical sales data into actionable demand forecasts. 
 
@@ -67,7 +67,7 @@ npm run dev
 4. Select your desired forecasting model (we recommend **Prophet**) and forecast horizon (e.g., 30 days).
 5. Click **Generate forecast**.
 
-![Generated Forecast](project-docs/screenshots/filled_dashboard.png)
+
 
 ---
 
